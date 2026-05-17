@@ -1,0 +1,44 @@
+/* Feebak brand tokens — sourced from feebak.com */
+:root {
+  --fb-blue: #286efa;
+  --fb-blue-hover: #1a5ce8;
+  --fb-navy-deep: #091f66;
+  --fb-navy: #263959;
+  --fb-purple: #895eff;
+  --fb-surface: #f6f8fe;
+  --fb-tint: #eef2ff;
+  --fb-text: #263959;
+  --fb-text-muted: #636363;
+  --fb-border: #d8def0;
+  --fb-danger: #d64545;
+  --fb-radius: 10px;
+  --fb-shadow: 0 6px 24px rgba(9, 31, 102, 0.08);
+  --fb-font: 'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--fb-surface);
+  color: var(--fb-text);
+  font-family: var(--fb-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--fb-blue);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
